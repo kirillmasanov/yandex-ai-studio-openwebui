@@ -39,6 +39,7 @@
    - в поле **Yandex Cloud Folder Id** вводим ID нашего каталога в AI Studio
    - в поле **Agents Ids** вводим ID агента, созданного в AI Studio
    - при необходимости в поле **Agent Names** вводим имя агента, которое будет отображаться в Open WebUI вместо ID агента
+   
      <img src="images/image03.png" alt="image03.png" width="392" height="600">
 
 5. Возвращаемся в раздел **Функции** (**Functions**) и с помощью переключателя включаем созданную функцию.
